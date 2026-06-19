@@ -46,7 +46,6 @@
                 @endif
 
                 <!-- Peran badge -->
-                <span class="badge-role">{{ $member->role }}</span>
 
                 <!-- Name & NIM -->
                 <h5 class="fw-bold text-dark mb-1">{{ $member->nama }}</h5>

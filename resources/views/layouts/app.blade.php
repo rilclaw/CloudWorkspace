@@ -39,16 +39,6 @@
                 
                 <hr class="mx-3 text-secondary my-3">
                 <div class="px-4 text-xs text-muted mb-2 text-uppercase font-weight-bold" style="font-size: 0.75rem;">Halaman Publik</div>
-                
-                <a href="{{ route('profile') }}" class="list-group-item list-group-item-action {{ Route::is('profile') ? 'active' : '' }}" target="_blank">
-                    <i class="bi bi-card-list"></i> Profil Kelompok <i class="bi bi-box-arrow-up-right ms-auto font-size-xs text-muted"></i>
-                </a>
-                <a href="{{ route('landing') }}" class="list-group-item list-group-item-action">
-                    <i class="bi bi-house"></i> Landing Page
-                </a>
-                
-                <hr class="mx-3 text-secondary my-3">
-                
                 <form action="{{ route('logout') }}" method="POST" class="px-3">
                     @csrf
                     <button type="submit" class="btn btn-outline-danger w-100 py-2 d-flex align-items-center justify-content-center gap-2 rounded-3 border-0">

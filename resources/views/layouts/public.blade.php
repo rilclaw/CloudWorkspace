@@ -64,12 +64,6 @@
                         <a class="nav-link" href="{{ Route::is('landing') ? '#beranda' : route('landing') }}"><i class="bi bi-house-door me-1"></i> Beranda</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="{{ Route::is('landing') ? '#fitur' : route('landing') . '#fitur' }}"><i class="bi bi-cpu me-1"></i> Fitur</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="{{ Route::is('landing') ? '#monitoring' : route('landing') . '#monitoring' }}"><i class="bi bi-activity me-1"></i> Node Status</a>
-                    </li>
-                    <li class="nav-item">
                         <a class="nav-link" href="{{ Route::is('landing') ? '#tim' : route('landing') . '#tim' }}"><i class="bi bi-people me-1"></i> Tim Pengembang</a>
                     </li>
                 </ul>

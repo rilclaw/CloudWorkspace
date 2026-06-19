@@ -17,7 +17,6 @@ return new class extends Migration
             $table->string('nim')->unique();
             $table->string('kelas');
             $table->string('foto')->nullable();
-            $table->string('role');
             $table->timestamps();
         });
     }

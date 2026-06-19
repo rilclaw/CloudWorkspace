@@ -70,16 +70,6 @@
                                 <div class="invalid-feedback">{{ $message }}</div>
                             @enderror
                         </div>
-
-                        <!-- Role / Peran Kelompok -->
-                        <div class="mb-4">
-                            <label for="role" class="form-label fw-bold text-dark" style="font-size: 0.9rem;">Peran dalam Kelompok</label>
-                            <input type="text" name="role" id="role" class="form-control py-2.5 rounded-3 @error('role') is-invalid @enderror" placeholder="Contoh: Cloud Architect" value="{{ old('role', $anggota->role) }}" required>
-                            @error('role')
-                                <div class="invalid-feedback">{{ $message }}</div>
-                            @enderror
-                        </div>
-
                         <!-- Submit Buttons -->
                         <div class="d-flex gap-2">
                             <button type="submit" class="btn btn-primary-gradient px-4 py-2.5 rounded-3 d-flex align-items-center gap-2">

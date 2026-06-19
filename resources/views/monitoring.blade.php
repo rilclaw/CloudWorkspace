@@ -91,59 +91,6 @@
             </div>
         </div>
     </div>
-
-    <!-- Mock CPU/RAM Metrics (Highly Aesthetic) -->
-    <div class="col-12">
-        <div class="glass-card border-0 p-4 shadow-sm">
-            <h5 class="fw-bold text-dark mb-4 d-flex align-items-center gap-2">
-                <i class="bi bi-graph-up text-success"></i> Penggunaan Sumber Daya Server (Mock Metrics)
-            </h5>
-            
-            <div class="row g-4">
-                <!-- CPU Usage -->
-                <div class="col-md-4">
-                    <div class="p-3 bg-light rounded-4">
-                        <div class="d-flex align-items-center justify-content-between mb-2">
-                            <span class="fw-semibold text-dark"><i class="bi bi-cpu-fill text-primary"></i> Beban CPU</span>
-                            <span class="fw-bold text-primary" id="cpu-percent">24%</span>
-                        </div>
-                        <div class="progress rounded-pill" style="height: 10px;">
-                            <div id="cpu-progress" class="progress-bar progress-bar-striped progress-bar-animated bg-primary" role="progressbar" style="width: 24%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Memory Usage -->
-                <div class="col-md-4">
-                    <div class="p-3 bg-light rounded-4">
-                        <div class="d-flex align-items-center justify-content-between mb-2">
-                            <span class="fw-semibold text-dark"><i class="bi bi-memory text-info"></i> Memori RAM</span>
-                            <span class="fw-bold text-info" id="ram-percent">58%</span>
-                        </div>
-                        <div class="progress rounded-pill" style="height: 10px;">
-                            <div id="ram-progress" class="progress-bar progress-bar-striped progress-bar-animated bg-info" role="progressbar" style="width: 58%"></div>
-                        </div>
-                        <small class="text-muted text-xs mt-1 d-block" style="font-size: 0.75rem;">Terpakai: 4.64 GB / Total: 8.00 GB</small>
-                    </div>
-                </div>
-
-                <!-- Storage Usage -->
-                <div class="col-md-4">
-                    <div class="p-3 bg-light rounded-4">
-                        <div class="d-flex align-items-center justify-content-between mb-2">
-                            <span class="fw-semibold text-dark"><i class="bi bi-hdd-fill text-warning"></i> Penyimpanan Disk</span>
-                            <span class="fw-bold text-warning">42%</span>
-                        </div>
-                        <div class="progress rounded-pill" style="height: 10px;">
-                            <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" role="progressbar" style="width: 42%"></div>
-                        </div>
-                        <small class="text-muted text-xs mt-1 d-block" style="font-size: 0.75rem;">Terpakai: 210 GB / Kosong: 290 GB</small>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
 @endsection
 
 @section('scripts')
@@ -161,19 +108,5 @@
         timeText.textContent = `: ${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
     }
     setInterval(updateLiveTime, 1000);
-
-    // Mock CPU and RAM fluctuations
-    function fluctuateMetrics() {
-        // CPU range 15% - 45%
-        const cpuVal = Math.floor(Math.random() * (45 - 15 + 1)) + 15;
-        document.getElementById('cpu-percent').textContent = `${cpuVal}%`;
-        document.getElementById('cpu-progress').style.width = `${cpuVal}%`;
-
-        // RAM range 55% - 63%
-        const ramVal = Math.floor(Math.random() * (63 - 55 + 1)) + 55;
-        document.getElementById('ram-percent').textContent = `${ramVal}%`;
-        document.getElementById('ram-progress').style.width = `${ramVal}%`;
-    }
-    setInterval(fluctuateMetrics, 3000);
 </script>
 @endsection

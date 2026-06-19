@@ -11,6 +11,5 @@ class Anggota extends Model
         'nim',
         'kelas',
         'foto',
-        'role',
     ];
 }

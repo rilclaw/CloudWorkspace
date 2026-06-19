@@ -70,9 +70,6 @@
                                 <td>
                                     <span class="badge bg-secondary-subtle text-secondary rounded-pill px-2.5 py-1.5 fw-semibold" style="font-size: 0.8rem;">{{ $item->kelas }}</span>
                                 </td>
-                                <td>
-                                    <span class="badge bg-primary-subtle text-primary rounded-pill px-2.5 py-1.5 fw-semibold" style="font-size: 0.8rem;">{{ $item->role }}</span>
-                                </td>
                                 <td class="text-end pe-3">
                                     <div class="d-inline-flex gap-1">
                                         <a href="{{ route('anggota.edit', $item->id) }}" class="btn btn-sm btn-outline-primary rounded-2 d-flex align-items-center gap-1 px-2.5 py-1.5" title="Edit">

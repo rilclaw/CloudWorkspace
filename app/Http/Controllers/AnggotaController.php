@@ -19,8 +19,7 @@ class AnggotaController extends Controller
         if ($search) {
             $query->where('nama', 'like', "%{$search}%")
                   ->orWhere('nim', 'like', "%{$search}%")
-                  ->orWhere('kelas', 'like', "%{$search}%")
-                  ->orWhere('role', 'like', "%{$search}%");
+                  ->orWhere('kelas', 'like', "%{$search}%");
         }
 
         $anggota = $query->orderBy('nama', 'asc')->paginate(10);
@@ -44,7 +43,6 @@ class AnggotaController extends Controller
             'nama' => 'required|string|max:255',
             'nim' => 'required|string|max:50|unique:anggotas,nim',
             'kelas' => 'required|string|max:50',
-            'role' => 'required|string|max:100',
             'foto' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:2048',
         ], [
             'nim.unique' => 'NIM sudah terdaftar.',
@@ -98,7 +96,6 @@ class AnggotaController extends Controller
             'nama' => 'required|string|max:255',
             'nim' => 'required|string|max:50|unique:anggotas,nim,' . $anggota->id,
             'kelas' => 'required|string|max:50',
-            'role' => 'required|string|max:100',
             'foto' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:2048',
         ], [
             'nim.unique' => 'NIM sudah terdaftar.',
